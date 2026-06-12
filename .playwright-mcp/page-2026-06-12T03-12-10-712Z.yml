@@ -1,0 +1,262 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e7]:
+      - img [ref=e8]
+    - generic [ref=e11]:
+      - button "Open issues overlay" [ref=e12]:
+        - generic [ref=e13]:
+          - generic [ref=e14]: "4"
+          - generic [ref=e15]: "5"
+        - generic [ref=e16]:
+          - text: Issue
+          - generic [ref=e17]: s
+      - button "Collapse issues badge" [ref=e18]:
+        - img [ref=e19]
+  - generic [ref=e21]:
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - img "Logotipo DEMASBE" [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]: DEMASBE
+          - generic [ref=e31]: Gestión Integral de Obra
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - img [ref=e35]
+            - text: Comercial
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "CRM" [ref=e41] [cursor=pointer]:
+                - /url: /crm
+                - img [ref=e42]
+                - generic [ref=e47]: CRM
+            - listitem [ref=e48]:
+              - link "Licitaciones" [ref=e49] [cursor=pointer]:
+                - /url: /licitaciones
+                - img [ref=e50]
+                - generic [ref=e53]: Licitaciones
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - img [ref=e56]
+            - text: Obra
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - link "Proyectos" [ref=e64] [cursor=pointer]:
+                - /url: /proyectos
+                - img [ref=e65]
+                - generic [ref=e75]: Proyectos
+            - listitem [ref=e76]:
+              - link "Presupuestos (APU)" [ref=e77] [cursor=pointer]:
+                - /url: /presupuestos
+                - img [ref=e78]
+                - generic [ref=e80]: Presupuestos (APU)
+            - listitem [ref=e81]:
+              - link "Contratos" [ref=e82] [cursor=pointer]:
+                - /url: /contratos
+                - img [ref=e83]
+                - generic [ref=e87]: Contratos
+            - listitem [ref=e88]:
+              - link "Planeación" [ref=e89] [cursor=pointer]:
+                - /url: /planeacion
+                - img [ref=e90]
+                - generic [ref=e92]: Planeación
+            - listitem [ref=e93]:
+              - link "Control de Obra" [ref=e94] [cursor=pointer]:
+                - /url: /control-obra
+                - img [ref=e95]
+                - generic [ref=e97]: Control de Obra
+            - listitem [ref=e98]:
+              - link "Estimaciones" [ref=e99] [cursor=pointer]:
+                - /url: /estimaciones
+                - img [ref=e100]
+                - generic [ref=e103]: Estimaciones
+              - generic: "3"
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - img [ref=e106]
+            - text: Calidad e Ingeniería
+          - list [ref=e111]:
+            - listitem [ref=e112]:
+              - link "QA/QC y Dossier" [ref=e113] [cursor=pointer]:
+                - /url: /qa-qc
+                - img [ref=e114]
+                - generic [ref=e118]: QA/QC y Dossier
+            - listitem [ref=e119]:
+              - link "Gestión Documental" [ref=e120] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e121]
+                - generic [ref=e124]: Gestión Documental
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - text: Seguridad
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - link "SSPA / HSE" [ref=e133] [cursor=pointer]:
+                - /url: /sspa-hse
+                - img [ref=e134]
+                - generic [ref=e136]: SSPA / HSE
+              - generic: "2"
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - img [ref=e139]
+            - text: Suministro
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - link "Compras / Procura" [ref=e146] [cursor=pointer]:
+                - /url: /compras
+                - img [ref=e147]
+                - generic [ref=e151]: Compras / Procura
+            - listitem [ref=e152]:
+              - link "Almacén e Inventario" [ref=e153] [cursor=pointer]:
+                - /url: /almacen
+                - img [ref=e154]
+                - generic [ref=e157]: Almacén e Inventario
+            - listitem [ref=e158]:
+              - link "Maquinaria y Equipo" [ref=e159] [cursor=pointer]:
+                - /url: /maquinaria
+                - img [ref=e160]
+                - generic [ref=e165]: Maquinaria y Equipo
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - img [ref=e168]
+            - text: Personas
+          - list [ref=e174]:
+            - listitem [ref=e175]:
+              - link "RH y Nómina" [ref=e176] [cursor=pointer]:
+                - /url: /rh-nomina
+                - img [ref=e177]
+                - generic [ref=e189]: RH y Nómina
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - img [ref=e192]
+            - text: Finanzas
+          - list [ref=e196]:
+            - listitem [ref=e197]:
+              - link "Contabilidad" [ref=e198] [cursor=pointer]:
+                - /url: /contabilidad
+                - img [ref=e199]
+                - generic [ref=e201]: Contabilidad
+            - listitem [ref=e202]:
+              - link "CFDI / Facturación" [ref=e203] [cursor=pointer]:
+                - /url: /cfdi
+                - img [ref=e204]
+                - generic [ref=e206]: CFDI / Facturación
+              - generic: "5"
+            - listitem [ref=e207]:
+              - link "Tesorería" [ref=e208] [cursor=pointer]:
+                - /url: /tesoreria
+                - img [ref=e209]
+                - generic [ref=e211]: Tesorería
+            - listitem [ref=e212]:
+              - link "Activos Fijos" [ref=e213] [cursor=pointer]:
+                - /url: /activos-fijos
+                - img [ref=e214]
+                - generic [ref=e218]: Activos Fijos
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - img [ref=e221]
+            - text: Análisis
+          - list [ref=e224]:
+            - listitem [ref=e225]:
+              - link "Reportes" [ref=e226] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e227]
+                - generic [ref=e230]: Reportes
+            - listitem [ref=e231]:
+              - link "Dashboards (BI)" [ref=e232] [cursor=pointer]:
+                - /url: /
+                - img [ref=e233]
+                - generic [ref=e235]: Dashboards (BI)
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - img [ref=e238]
+            - text: Administración
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "Usuarios" [ref=e244] [cursor=pointer]:
+                - /url: /administracion/usuarios
+                - img [ref=e245]
+                - generic [ref=e249]: Usuarios
+            - listitem [ref=e250]:
+              - link "Roles y Permisos" [ref=e251] [cursor=pointer]:
+                - /url: /administracion/roles
+                - img [ref=e252]
+                - generic [ref=e255]: Roles y Permisos
+            - listitem [ref=e256]:
+              - link "Auditoría" [ref=e257] [cursor=pointer]:
+                - /url: /administracion/auditoria
+                - img [ref=e258]
+                - generic [ref=e262]: Auditoría
+            - listitem [ref=e263]:
+              - link "Configuración" [ref=e264] [cursor=pointer]:
+                - /url: /administracion/configuracion
+                - img [ref=e265]
+                - generic [ref=e276]: Configuración
+      - button "Toggle Sidebar" [ref=e277]
+    - main [ref=e278]:
+      - generic [ref=e279]:
+        - button "Toggle Sidebar" [ref=e280]:
+          - img
+          - generic [ref=e281]: Toggle Sidebar
+        - separator [ref=e282]
+        - combobox "Seleccionar empresa" [ref=e283]:
+          - generic [ref=e284]: demasbe
+          - img: ▼
+        - textbox [ref=e285]: demasbe
+        - combobox "Seleccionar obra activa" [ref=e286]:
+          - generic [ref=e287]: obra-001
+          - img: ▼
+        - textbox [ref=e288]: obra-001
+        - generic [ref=e289]:
+          - img
+          - searchbox "Buscador global" [ref=e290]
+        - generic [ref=e291]:
+          - button "Cambiar tema" [ref=e292]:
+            - button "Cambiar tema" [ref=e293]:
+              - img
+          - button "Notificaciones, sin notificaciones nuevas" [ref=e294]:
+            - img
+          - button "Ayuda" [ref=e295]:
+            - button "Ayuda" [ref=e296]:
+              - img
+          - separator [ref=e297]
+          - button "Menú de usuario" [ref=e298]:
+            - button "Menú de usuario" [ref=e299]:
+              - generic [ref=e301]: LG
+              - generic [ref=e302]:
+                - paragraph [ref=e303]: Leisdy Gone
+                - paragraph [ref=e304]: Director General
+              - img
+      - generic [ref=e305]:
+        - navigation "breadcrumb" [ref=e307]:
+          - list [ref=e308]:
+            - generic [ref=e309]:
+              - listitem [ref=e310]:
+                - link "Análisis" [ref=e311] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e312]:
+                - img [ref=e313]
+            - generic [ref=e315]:
+              - listitem [ref=e316]:
+                - link "Dashboards (BI)" [ref=e317] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e318]:
+                - img [ref=e319]
+            - listitem [ref=e322]:
+              - link "Dirección" [disabled] [ref=e323]
+        - generic [ref=e324]:
+          - generic [ref=e325]:
+            - heading "Dashboard de Dirección" [level=1] [ref=e326]
+            - paragraph [ref=e327]: Control físico-financiero en tiempo real de todas las obras.
+          - generic [ref=e328]:
+            - 'button "Estado: vista" [ref=e329]':
+              - 'button "Estado: vista" [ref=e330]'
+            - button "Exportar" [ref=e331]:
+              - img
+              - text: Exportar
+            - button "Nueva obra" [ref=e332]:
+              - img
+              - text: Nueva obra
+  - region "Notifications alt+T"
+  - alert [ref=e347]

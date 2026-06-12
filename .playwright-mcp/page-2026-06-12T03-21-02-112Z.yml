@@ -1,0 +1,53 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]: DEMASBE
+      - generic [ref=e6]:
+        - paragraph [ref=e7]: Infraestructura · Ductos · Plataformas Industriales
+        - heading "Control físico-financiero de cada obra, en un solo lugar." [level=2] [ref=e8]
+        - paragraph [ref=e9]: Avance real vs. presupuesto vs. estimado vs. facturado. La plataforma interna que integra obra, calidad, SSPA, suministro y finanzas para el sector industrial y energético.
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - term [ref=e12]: "+25"
+            - definition [ref=e13]: Obras gestionadas
+          - generic [ref=e14]:
+            - term [ref=e15]: PEMEX·CFE
+            - definition [ref=e16]: Clientes
+          - generic [ref=e17]:
+            - term [ref=e18]: 99.9%
+            - definition [ref=e19]: Disponibilidad
+      - paragraph [ref=e20]: Villahermosa, Tabasco · México
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - img "Logotipo DEMASBE" [ref=e26]
+        - heading "Plataforma DEMASBE" [level=1] [ref=e27]
+        - paragraph [ref=e28]: Gestión Integral de Obra · Ingeniería y Construcción
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "Iniciar sesión" [level=2] [ref=e32]
+          - paragraph [ref=e33]: Acceso exclusivo para personal interno.
+        - generic [ref=e34]:
+          - generic [ref=e35]: Usuario o correo corporativo
+          - generic [ref=e36]:
+            - img
+            - textbox "Usuario o correo corporativo" [ref=e37]:
+              - /placeholder: nombre@demasbe.com.mx
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]: Contraseña
+            - link "¿Olvidaste tu contraseña?" [ref=e41] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e42]:
+            - img
+            - textbox "Contraseña" [ref=e43]:
+              - /placeholder: ••••••••
+            - button "Mostrar contraseña" [ref=e44]:
+              - img [ref=e45]
+        - button "Continuar" [ref=e48]:
+          - text: Continuar
+          - img
+        - paragraph [ref=e49]: "Demo: usa cualquier usuario. Contraseña error simula fallo."
+      - paragraph [ref=e50]: © 2026 DEMASBE Ingeniería y Construcción · Villahermosa, Tabasco
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e56] [cursor=pointer]:
+    - img [ref=e57]

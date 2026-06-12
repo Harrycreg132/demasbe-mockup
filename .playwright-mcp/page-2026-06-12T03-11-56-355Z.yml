@@ -1,0 +1,11 @@
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e329] [cursor=pointer]:
+    - img [ref=e330]
+  - generic [ref=e1186]: $0
+  - generic [ref=e1647]:
+    - img [ref=e1648]
+    - heading "This page couldn’t load" [level=1] [ref=e1650]
+    - paragraph [ref=e1651]: Reload to try again, or go back.
+    - generic [ref=e1652]:
+      - button "Reload" [ref=e1654] [cursor=pointer]
+      - button "Back" [ref=e1655] [cursor=pointer]

@@ -1,0 +1,418 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - img "Logotipo DEMASBE" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: DEMASBE
+          - generic [ref=e12]: Gestión Integral de Obra
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - img [ref=e16]
+            - text: Comercial
+          - list [ref=e20]:
+            - listitem [ref=e21]:
+              - link "CRM" [ref=e22] [cursor=pointer]:
+                - /url: /crm
+                - img [ref=e23]
+                - generic [ref=e28]: CRM
+            - listitem [ref=e29]:
+              - link "Licitaciones" [ref=e30] [cursor=pointer]:
+                - /url: /licitaciones
+                - img [ref=e31]
+                - generic [ref=e34]: Licitaciones
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - img [ref=e37]
+            - text: Obra
+          - list [ref=e43]:
+            - listitem [ref=e44]:
+              - link "Proyectos" [ref=e45] [cursor=pointer]:
+                - /url: /proyectos
+                - img [ref=e46]
+                - generic [ref=e56]: Proyectos
+            - listitem [ref=e57]:
+              - link "Presupuestos (APU)" [ref=e58] [cursor=pointer]:
+                - /url: /presupuestos
+                - img [ref=e59]
+                - generic [ref=e61]: Presupuestos (APU)
+            - listitem [ref=e62]:
+              - link "Contratos" [ref=e63] [cursor=pointer]:
+                - /url: /contratos
+                - img [ref=e64]
+                - generic [ref=e68]: Contratos
+            - listitem [ref=e69]:
+              - link "Planeación" [ref=e70] [cursor=pointer]:
+                - /url: /planeacion
+                - img [ref=e71]
+                - generic [ref=e73]: Planeación
+            - listitem [ref=e74]:
+              - link "Control de Obra" [ref=e75] [cursor=pointer]:
+                - /url: /control-obra
+                - img [ref=e76]
+                - generic [ref=e78]: Control de Obra
+            - listitem [ref=e79]:
+              - link "Estimaciones" [ref=e80] [cursor=pointer]:
+                - /url: /estimaciones
+                - img [ref=e81]
+                - generic [ref=e84]: Estimaciones
+              - generic: "3"
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - img [ref=e87]
+            - text: Calidad e Ingeniería
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "QA/QC y Dossier" [ref=e94] [cursor=pointer]:
+                - /url: /qa-qc
+                - img [ref=e95]
+                - generic [ref=e99]: QA/QC y Dossier
+            - listitem [ref=e100]:
+              - link "Gestión Documental" [ref=e101] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e102]
+                - generic [ref=e105]: Gestión Documental
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - img [ref=e108]
+            - text: Seguridad
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - link "SSPA / HSE" [ref=e114] [cursor=pointer]:
+                - /url: /sspa-hse
+                - img [ref=e115]
+                - generic [ref=e117]: SSPA / HSE
+              - generic: "2"
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - img [ref=e120]
+            - text: Suministro
+          - list [ref=e125]:
+            - listitem [ref=e126]:
+              - link "Compras / Procura" [ref=e127] [cursor=pointer]:
+                - /url: /compras
+                - img [ref=e128]
+                - generic [ref=e132]: Compras / Procura
+            - listitem [ref=e133]:
+              - link "Almacén e Inventario" [ref=e134] [cursor=pointer]:
+                - /url: /almacen
+                - img [ref=e135]
+                - generic [ref=e138]: Almacén e Inventario
+            - listitem [ref=e139]:
+              - link "Maquinaria y Equipo" [ref=e140] [cursor=pointer]:
+                - /url: /maquinaria
+                - img [ref=e141]
+                - generic [ref=e146]: Maquinaria y Equipo
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - img [ref=e149]
+            - text: Personas
+          - list [ref=e155]:
+            - listitem [ref=e156]:
+              - link "RH y Nómina" [ref=e157] [cursor=pointer]:
+                - /url: /rh-nomina
+                - img [ref=e158]
+                - generic [ref=e170]: RH y Nómina
+        - generic [ref=e171]:
+          - generic [ref=e172]:
+            - img [ref=e173]
+            - text: Finanzas
+          - list [ref=e177]:
+            - listitem [ref=e178]:
+              - link "Contabilidad" [ref=e179] [cursor=pointer]:
+                - /url: /contabilidad
+                - img [ref=e180]
+                - generic [ref=e182]: Contabilidad
+            - listitem [ref=e183]:
+              - link "CFDI / Facturación" [ref=e184] [cursor=pointer]:
+                - /url: /cfdi
+                - img [ref=e185]
+                - generic [ref=e187]: CFDI / Facturación
+              - generic: "5"
+            - listitem [ref=e188]:
+              - link "Tesorería" [ref=e189] [cursor=pointer]:
+                - /url: /tesoreria
+                - img [ref=e190]
+                - generic [ref=e192]: Tesorería
+            - listitem [ref=e193]:
+              - link "Activos Fijos" [ref=e194] [cursor=pointer]:
+                - /url: /activos-fijos
+                - img [ref=e195]
+                - generic [ref=e199]: Activos Fijos
+        - generic [ref=e200]:
+          - generic [ref=e201]:
+            - img [ref=e202]
+            - text: Análisis
+          - list [ref=e205]:
+            - listitem [ref=e206]:
+              - link "Reportes" [ref=e207] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e208]
+                - generic [ref=e211]: Reportes
+            - listitem [ref=e212]:
+              - link "Dashboards (BI)" [ref=e213] [cursor=pointer]:
+                - /url: /
+                - img [ref=e214]
+                - generic [ref=e216]: Dashboards (BI)
+        - generic [ref=e217]:
+          - generic [ref=e218]:
+            - img [ref=e219]
+            - text: Administración
+          - list [ref=e223]:
+            - listitem [ref=e224]:
+              - link "Usuarios" [ref=e225] [cursor=pointer]:
+                - /url: /administracion/usuarios
+                - img [ref=e226]
+                - generic [ref=e230]: Usuarios
+            - listitem [ref=e231]:
+              - link "Roles y Permisos" [ref=e232] [cursor=pointer]:
+                - /url: /administracion/roles
+                - img [ref=e233]
+                - generic [ref=e236]: Roles y Permisos
+            - listitem [ref=e237]:
+              - link "Auditoría" [ref=e238] [cursor=pointer]:
+                - /url: /administracion/auditoria
+                - img [ref=e239]
+                - generic [ref=e243]: Auditoría
+            - listitem [ref=e244]:
+              - link "Configuración" [ref=e245] [cursor=pointer]:
+                - /url: /administracion/configuracion
+                - img [ref=e246]
+                - generic [ref=e257]: Configuración
+      - button "Toggle Sidebar" [ref=e258]
+    - main [ref=e259]:
+      - generic [ref=e260]:
+        - button "Toggle Sidebar" [ref=e261]:
+          - img
+          - generic [ref=e262]: Toggle Sidebar
+        - separator [ref=e263]
+        - combobox "Seleccionar empresa" [ref=e264]:
+          - generic [ref=e265]: demasbe
+          - img: ▼
+        - textbox [ref=e266]: demasbe
+        - combobox "Seleccionar obra activa" [ref=e267]:
+          - generic [ref=e268]: obra-001
+          - img: ▼
+        - textbox [ref=e269]: obra-001
+        - generic [ref=e270]:
+          - img
+          - searchbox "Buscador global" [ref=e271]
+        - generic [ref=e272]:
+          - button
+          - button "Cambiar tema" [ref=e273]:
+            - img
+          - button "Notificaciones, sin notificaciones nuevas" [ref=e274]:
+            - img
+          - button
+          - button "Ayuda" [ref=e275]:
+            - img
+          - separator [ref=e276]
+          - button
+          - button "Menú de usuario" [ref=e277]:
+            - generic [ref=e279]: LG
+            - generic [ref=e280]:
+              - paragraph [ref=e281]: Leisdy Gone
+              - paragraph [ref=e282]: Director General
+            - img
+      - generic [ref=e283]:
+        - navigation "breadcrumb" [ref=e285]:
+          - list [ref=e286]:
+            - generic [ref=e287]:
+              - listitem [ref=e288]:
+                - link "Comercial" [ref=e289] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e290]:
+                - img [ref=e291]
+            - listitem [ref=e294]:
+              - link "Licitaciones" [disabled] [ref=e295]
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - heading "Licitaciones" [level=1] [ref=e298]
+            - paragraph [ref=e299]: Seguimiento de concursos, propuestas y adjudicaciones.
+          - button "Nueva licitación" [ref=e301]:
+            - img
+            - text: Nueva licitación
+      - generic [ref=e302]:
+        - generic [ref=e303]:
+          - generic [ref=e305]:
+            - generic [ref=e306]:
+              - generic [ref=e307]: Ganadas
+              - img [ref=e309]
+            - generic [ref=e315]:
+              - paragraph [ref=e316]: "2"
+              - paragraph [ref=e317]: $13.7 M adjudicado
+          - generic [ref=e319]:
+            - generic [ref=e320]:
+              - generic [ref=e321]: Perdidas
+              - img [ref=e323]
+            - generic [ref=e327]:
+              - paragraph [ref=e328]: "2"
+              - paragraph [ref=e329]: $6.1 M no adjudicado
+          - generic [ref=e331]:
+            - generic [ref=e332]:
+              - generic [ref=e333]: Tasa de adjudicación
+              - img [ref=e335]
+            - generic [ref=e339]:
+              - paragraph [ref=e340]: 50%
+              - paragraph [ref=e341]: 2 de 4 resueltas
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - generic [ref=e345]: En proceso
+              - img [ref=e347]
+            - generic [ref=e350]:
+              - paragraph [ref=e351]: "3"
+              - paragraph [ref=e352]: $15.8 M en juego
+        - generic [ref=e353]:
+          - generic [ref=e354]:
+            - generic [ref=e355]:
+              - generic [ref=e356]: Concursos
+              - generic [ref=e357]: 7 de 7 licitaciones
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - img [ref=e360]
+                - textbox "Buscar por obra, número o cliente" [ref=e363]
+              - generic [ref=e364]:
+                - combobox [ref=e365]:
+                  - generic [ref=e366]: todos
+                  - img: ▼
+                - textbox [ref=e367]: todos
+                - generic [ref=e368]:
+                  - button "Todas" [ref=e369]
+                  - button "En proceso" [ref=e370]
+                  - button "Ganada" [ref=e371]
+                  - button "Perdida" [ref=e372]
+          - table [ref=e376]:
+            - rowgroup [ref=e377]:
+              - row "Obra / Concurso Cliente Publicación Presentación Fallo Estatus Monto Acción" [ref=e378]:
+                - columnheader "Obra / Concurso" [ref=e379]
+                - columnheader "Cliente" [ref=e380]
+                - columnheader "Publicación" [ref=e381]
+                - columnheader "Presentación" [ref=e382]
+                - columnheader "Fallo" [ref=e383]
+                - columnheader "Estatus" [ref=e384]
+                - columnheader "Monto" [ref=e385]
+                - columnheader "Acción" [ref=e386]
+            - rowgroup [ref=e387]:
+              - row "Construcción de ducto 36\" Cactus–Nuevo PEMEX LPN-2025-018 · Licitación Pública Nacional Petróleos Mexicanos (PEMEX) 04 mar 2025 02 abr 2025 18 abr 2025 Ganada $8.5 M Ver" [ref=e388]:
+                - cell "Construcción de ducto 36\" Cactus–Nuevo PEMEX LPN-2025-018 · Licitación Pública Nacional" [ref=e389]:
+                  - generic [ref=e390]:
+                    - generic [ref=e391]: Construcción de ducto 36" Cactus–Nuevo PEMEX
+                    - generic [ref=e392]: LPN-2025-018 · Licitación Pública Nacional
+                - cell "Petróleos Mexicanos (PEMEX)" [ref=e393]
+                - cell "04 mar 2025" [ref=e394]
+                - cell "02 abr 2025" [ref=e395]
+                - cell "18 abr 2025" [ref=e396]
+                - cell "Ganada" [ref=e397]:
+                  - generic [ref=e398]: Ganada
+                - cell "$8.5 M" [ref=e399]
+                - cell "Ver" [ref=e400]:
+                  - link "Ver" [ref=e401] [cursor=pointer]:
+                    - /url: /licitaciones/lic-001
+                    - text: Ver
+                    - img
+              - row "Subestación eléctrica encapsulada 115 kV LPI-2025-007 · Licitación Pública Internacional Comisión Federal de Electricidad 10 abr 2025 12 may 2025 30 may 2025 En proceso $7.3 M Ver" [ref=e402]:
+                - cell "Subestación eléctrica encapsulada 115 kV LPI-2025-007 · Licitación Pública Internacional" [ref=e403]:
+                  - generic [ref=e404]:
+                    - generic [ref=e405]: Subestación eléctrica encapsulada 115 kV
+                    - generic [ref=e406]: LPI-2025-007 · Licitación Pública Internacional
+                - cell "Comisión Federal de Electricidad" [ref=e407]
+                - cell "10 abr 2025" [ref=e408]
+                - cell "12 may 2025" [ref=e409]
+                - cell "30 may 2025" [ref=e410]
+                - cell "En proceso" [ref=e411]:
+                  - generic [ref=e412]: En proceso
+                - cell "$7.3 M" [ref=e413]
+                - cell "Ver" [ref=e414]:
+                  - link "Ver" [ref=e415] [cursor=pointer]:
+                    - /url: /licitaciones/lic-002
+                    - text: Ver
+                    - img
+              - row "Rack de tuberías de proceso planta Atasta INV-2025-031 · Invitación a 3 Grupo Constructor del Sureste S.A. de C.V. 02 may 2025 20 may 2025 04 jun 2025 En proceso $4.8 M Ver" [ref=e416]:
+                - cell "Rack de tuberías de proceso planta Atasta INV-2025-031 · Invitación a 3" [ref=e417]:
+                  - generic [ref=e418]:
+                    - generic [ref=e419]: Rack de tuberías de proceso planta Atasta
+                    - generic [ref=e420]: INV-2025-031 · Invitación a 3
+                - cell "Grupo Constructor del Sureste S.A. de C.V." [ref=e421]
+                - cell "02 may 2025" [ref=e422]
+                - cell "20 may 2025" [ref=e423]
+                - cell "04 jun 2025" [ref=e424]
+                - cell "En proceso" [ref=e425]:
+                  - generic [ref=e426]: En proceso
+                - cell "$4.8 M" [ref=e427]
+                - cell "Ver" [ref=e428]:
+                  - link "Ver" [ref=e429] [cursor=pointer]:
+                    - /url: /licitaciones/lic-003
+                    - text: Ver
+                    - img
+              - row "Rehabilitación de camino rural km 0+000 al 12+400 LPN-2025-009 · Licitación Pública Nacional Secretaría de Infraestructura del Estado 12 feb 2025 10 mar 2025 26 mar 2025 Perdida $3.6 M Ver" [ref=e430]:
+                - cell "Rehabilitación de camino rural km 0+000 al 12+400 LPN-2025-009 · Licitación Pública Nacional" [ref=e431]:
+                  - generic [ref=e432]:
+                    - generic [ref=e433]: Rehabilitación de camino rural km 0+000 al 12+400
+                    - generic [ref=e434]: LPN-2025-009 · Licitación Pública Nacional
+                - cell "Secretaría de Infraestructura del Estado" [ref=e435]
+                - cell "12 feb 2025" [ref=e436]
+                - cell "10 mar 2025" [ref=e437]
+                - cell "26 mar 2025" [ref=e438]
+                - cell "Perdida" [ref=e439]:
+                  - generic [ref=e440]: Perdida
+                - cell "$3.6 M" [ref=e441]
+                - cell "Ver" [ref=e442]:
+                  - link "Ver" [ref=e443] [cursor=pointer]:
+                    - /url: /licitaciones/lic-004
+                    - text: Ver
+                    - img
+              - row "Interconexión de tubería 24\" en patio de tanques INV-2025-044 · Invitación a 3 Operadora Industrial del Golfo S.A. 19 may 2025 09 jun 2025 23 jun 2025 En proceso $3.7 M Ver" [ref=e444]:
+                - cell "Interconexión de tubería 24\" en patio de tanques INV-2025-044 · Invitación a 3" [ref=e445]:
+                  - generic [ref=e446]:
+                    - generic [ref=e447]: Interconexión de tubería 24" en patio de tanques
+                    - generic [ref=e448]: INV-2025-044 · Invitación a 3
+                - cell "Operadora Industrial del Golfo S.A." [ref=e449]
+                - cell "19 may 2025" [ref=e450]
+                - cell "09 jun 2025" [ref=e451]
+                - cell "23 jun 2025" [ref=e452]
+                - cell "En proceso" [ref=e453]:
+                  - generic [ref=e454]: En proceso
+                - cell "$3.7 M" [ref=e455]
+                - cell "Ver" [ref=e456]:
+                  - link "Ver" [ref=e457] [cursor=pointer]:
+                    - /url: /licitaciones/lic-005
+                    - text: Ver
+                    - img
+              - row "Mantenimiento de plataforma marina Atasta LPN-2024-052 · Licitación Pública Nacional Petróleos Mexicanos (PEMEX) 08 nov 2024 05 dic 2024 19 dic 2024 Ganada $5.2 M Ver" [ref=e458]:
+                - cell "Mantenimiento de plataforma marina Atasta LPN-2024-052 · Licitación Pública Nacional" [ref=e459]:
+                  - generic [ref=e460]:
+                    - generic [ref=e461]: Mantenimiento de plataforma marina Atasta
+                    - generic [ref=e462]: LPN-2024-052 · Licitación Pública Nacional
+                - cell "Petróleos Mexicanos (PEMEX)" [ref=e463]
+                - cell "08 nov 2024" [ref=e464]
+                - cell "05 dic 2024" [ref=e465]
+                - cell "19 dic 2024" [ref=e466]
+                - cell "Ganada" [ref=e467]:
+                  - generic [ref=e468]: Ganada
+                - cell "$5.2 M" [ref=e469]
+                - cell "Ver" [ref=e470]:
+                  - link "Ver" [ref=e471] [cursor=pointer]:
+                    - /url: /licitaciones/lic-006
+                    - text: Ver
+                    - img
+              - row "Estación de regulación y medición de gas INV-2024-038 · Invitación a 3 Transportadora de Gas Natural del Bajío 16 sep 2024 04 oct 2024 21 oct 2024 Perdida $2.5 M Ver" [ref=e472]:
+                - cell "Estación de regulación y medición de gas INV-2024-038 · Invitación a 3" [ref=e473]:
+                  - generic [ref=e474]:
+                    - generic [ref=e475]: Estación de regulación y medición de gas
+                    - generic [ref=e476]: INV-2024-038 · Invitación a 3
+                - cell "Transportadora de Gas Natural del Bajío" [ref=e477]
+                - cell "16 sep 2024" [ref=e478]
+                - cell "04 oct 2024" [ref=e479]
+                - cell "21 oct 2024" [ref=e480]
+                - cell "Perdida" [ref=e481]:
+                  - generic [ref=e482]: Perdida
+                - cell "$2.5 M" [ref=e483]
+                - cell "Ver" [ref=e484]:
+                  - link "Ver" [ref=e485] [cursor=pointer]:
+                    - /url: /licitaciones/lic-007
+                    - text: Ver
+                    - img
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e491] [cursor=pointer]:
+    - img [ref=e492]

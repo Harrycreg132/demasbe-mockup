@@ -1,0 +1,633 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e7]:
+      - img [ref=e8]
+    - generic [ref=e11]:
+      - button "Open issues overlay" [ref=e12]:
+        - generic [ref=e13]:
+          - generic [ref=e14]: "4"
+          - generic [ref=e15]: "5"
+        - generic [ref=e16]:
+          - text: Issue
+          - generic [ref=e17]: s
+      - button "Collapse issues badge" [ref=e18]:
+        - img [ref=e19]
+  - generic [ref=e21]:
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - img "Logotipo DEMASBE" [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]: DEMASBE
+          - generic [ref=e31]: Gestión Integral de Obra
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - img [ref=e35]
+            - text: Comercial
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "CRM" [ref=e41] [cursor=pointer]:
+                - /url: /crm
+                - img [ref=e42]
+                - generic [ref=e47]: CRM
+            - listitem [ref=e48]:
+              - link "Licitaciones" [ref=e49] [cursor=pointer]:
+                - /url: /licitaciones
+                - img [ref=e50]
+                - generic [ref=e53]: Licitaciones
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - img [ref=e56]
+            - text: Obra
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - link "Proyectos" [ref=e64] [cursor=pointer]:
+                - /url: /proyectos
+                - img [ref=e65]
+                - generic [ref=e75]: Proyectos
+            - listitem [ref=e76]:
+              - link "Presupuestos (APU)" [ref=e77] [cursor=pointer]:
+                - /url: /presupuestos
+                - img [ref=e78]
+                - generic [ref=e80]: Presupuestos (APU)
+            - listitem [ref=e81]:
+              - link "Contratos" [ref=e82] [cursor=pointer]:
+                - /url: /contratos
+                - img [ref=e83]
+                - generic [ref=e87]: Contratos
+            - listitem [ref=e88]:
+              - link "Planeación" [ref=e89] [cursor=pointer]:
+                - /url: /planeacion
+                - img [ref=e90]
+                - generic [ref=e92]: Planeación
+            - listitem [ref=e93]:
+              - link "Control de Obra" [ref=e94] [cursor=pointer]:
+                - /url: /control-obra
+                - img [ref=e95]
+                - generic [ref=e97]: Control de Obra
+            - listitem [ref=e98]:
+              - link "Estimaciones" [ref=e99] [cursor=pointer]:
+                - /url: /estimaciones
+                - img [ref=e100]
+                - generic [ref=e103]: Estimaciones
+              - generic: "3"
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - img [ref=e106]
+            - text: Calidad e Ingeniería
+          - list [ref=e111]:
+            - listitem [ref=e112]:
+              - link "QA/QC y Dossier" [ref=e113] [cursor=pointer]:
+                - /url: /qa-qc
+                - img [ref=e114]
+                - generic [ref=e118]: QA/QC y Dossier
+            - listitem [ref=e119]:
+              - link "Gestión Documental" [ref=e120] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e121]
+                - generic [ref=e124]: Gestión Documental
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - text: Seguridad
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - link "SSPA / HSE" [ref=e133] [cursor=pointer]:
+                - /url: /sspa-hse
+                - img [ref=e134]
+                - generic [ref=e136]: SSPA / HSE
+              - generic: "2"
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - img [ref=e139]
+            - text: Suministro
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - link "Compras / Procura" [ref=e146] [cursor=pointer]:
+                - /url: /compras
+                - img [ref=e147]
+                - generic [ref=e151]: Compras / Procura
+            - listitem [ref=e152]:
+              - link "Almacén e Inventario" [ref=e153] [cursor=pointer]:
+                - /url: /almacen
+                - img [ref=e154]
+                - generic [ref=e157]: Almacén e Inventario
+            - listitem [ref=e158]:
+              - link "Maquinaria y Equipo" [ref=e159] [cursor=pointer]:
+                - /url: /maquinaria
+                - img [ref=e160]
+                - generic [ref=e165]: Maquinaria y Equipo
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - img [ref=e168]
+            - text: Personas
+          - list [ref=e174]:
+            - listitem [ref=e175]:
+              - link "RH y Nómina" [ref=e176] [cursor=pointer]:
+                - /url: /rh-nomina
+                - img [ref=e177]
+                - generic [ref=e189]: RH y Nómina
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - img [ref=e192]
+            - text: Finanzas
+          - list [ref=e196]:
+            - listitem [ref=e197]:
+              - link "Contabilidad" [ref=e198] [cursor=pointer]:
+                - /url: /contabilidad
+                - img [ref=e199]
+                - generic [ref=e201]: Contabilidad
+            - listitem [ref=e202]:
+              - link "CFDI / Facturación" [ref=e203] [cursor=pointer]:
+                - /url: /cfdi
+                - img [ref=e204]
+                - generic [ref=e206]: CFDI / Facturación
+              - generic: "5"
+            - listitem [ref=e207]:
+              - link "Tesorería" [ref=e208] [cursor=pointer]:
+                - /url: /tesoreria
+                - img [ref=e209]
+                - generic [ref=e211]: Tesorería
+            - listitem [ref=e212]:
+              - link "Activos Fijos" [ref=e213] [cursor=pointer]:
+                - /url: /activos-fijos
+                - img [ref=e214]
+                - generic [ref=e218]: Activos Fijos
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - img [ref=e221]
+            - text: Análisis
+          - list [ref=e224]:
+            - listitem [ref=e225]:
+              - link "Reportes" [ref=e226] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e227]
+                - generic [ref=e230]: Reportes
+            - listitem [ref=e231]:
+              - link "Dashboards (BI)" [ref=e232] [cursor=pointer]:
+                - /url: /
+                - img [ref=e233]
+                - generic [ref=e235]: Dashboards (BI)
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - img [ref=e238]
+            - text: Administración
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "Usuarios" [ref=e244] [cursor=pointer]:
+                - /url: /administracion/usuarios
+                - img [ref=e245]
+                - generic [ref=e249]: Usuarios
+            - listitem [ref=e250]:
+              - link "Roles y Permisos" [ref=e251] [cursor=pointer]:
+                - /url: /administracion/roles
+                - img [ref=e252]
+                - generic [ref=e255]: Roles y Permisos
+            - listitem [ref=e256]:
+              - link "Auditoría" [ref=e257] [cursor=pointer]:
+                - /url: /administracion/auditoria
+                - img [ref=e258]
+                - generic [ref=e262]: Auditoría
+            - listitem [ref=e263]:
+              - link "Configuración" [ref=e264] [cursor=pointer]:
+                - /url: /administracion/configuracion
+                - img [ref=e265]
+                - generic [ref=e276]: Configuración
+      - button "Toggle Sidebar" [ref=e277]
+    - main [ref=e278]:
+      - generic [ref=e279]:
+        - button "Toggle Sidebar" [ref=e280]:
+          - img
+          - generic [ref=e281]: Toggle Sidebar
+        - separator [ref=e282]
+        - combobox "Seleccionar empresa" [ref=e283]:
+          - generic [ref=e284]: demasbe
+          - img: ▼
+        - textbox [ref=e285]: demasbe
+        - combobox "Seleccionar obra activa" [ref=e286]:
+          - generic [ref=e287]: obra-001
+          - img: ▼
+        - textbox [ref=e288]: obra-001
+        - generic [ref=e289]:
+          - img
+          - searchbox "Buscador global" [ref=e290]
+        - generic [ref=e291]:
+          - button "Cambiar tema" [ref=e292]:
+            - button "Cambiar tema" [ref=e293]:
+              - img
+          - button "6 notificaciones no leídas" [ref=e348]:
+            - img
+            - generic [ref=e349]: "6"
+          - button "Ayuda" [ref=e295]:
+            - button "Ayuda" [ref=e296]:
+              - img
+          - separator [ref=e297]
+          - button "Menú de usuario" [ref=e298]:
+            - button "Menú de usuario" [ref=e299]:
+              - generic [ref=e301]: LG
+              - generic [ref=e302]:
+                - paragraph [ref=e303]: Leisdy Gone
+                - paragraph [ref=e304]: Director General
+              - img
+      - generic [ref=e305]:
+        - navigation "breadcrumb" [ref=e307]:
+          - list [ref=e308]:
+            - generic [ref=e309]:
+              - listitem [ref=e310]:
+                - link "Análisis" [ref=e311] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e312]:
+                - img [ref=e313]
+            - generic [ref=e315]:
+              - listitem [ref=e316]:
+                - link "Dashboards (BI)" [ref=e317] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e318]:
+                - img [ref=e319]
+            - listitem [ref=e322]:
+              - link "Dirección" [disabled] [ref=e323]
+        - generic [ref=e324]:
+          - generic [ref=e325]:
+            - heading "Dashboard de Dirección" [level=1] [ref=e326]
+            - paragraph [ref=e327]: Control físico-financiero en tiempo real de todas las obras.
+          - generic [ref=e328]:
+            - 'button "Estado: vista" [ref=e329]':
+              - 'button "Estado: vista" [ref=e330]'
+            - button "Exportar" [ref=e331]:
+              - img
+              - text: Exportar
+            - button "Nueva obra" [ref=e332]:
+              - img
+              - text: Nueva obra
+      - generic [ref=e350]:
+        - generic [ref=e351]:
+          - generic [ref=e352]:
+            - img [ref=e353]
+            - text: Filtros
+          - combobox "Empresa" [ref=e354]:
+            - img
+            - generic [ref=e355]: demasbe
+            - img: ▼
+          - textbox [ref=e356]: demasbe
+          - combobox "Obra" [ref=e357]:
+            - generic [ref=e358]: todas
+            - img: ▼
+          - textbox [ref=e359]: todas
+          - combobox "Región" [ref=e360]:
+            - img
+            - generic [ref=e361]: Todas
+            - img: ▼
+          - textbox [ref=e362]: Todas
+          - combobox "Periodo" [ref=e363]:
+            - img
+            - generic [ref=e364]: Este mes
+            - img: ▼
+          - textbox [ref=e365]: Este mes
+        - generic [ref=e366]:
+          - generic [ref=e368]:
+            - generic [ref=e369]:
+              - generic [ref=e370]: Obras activas
+              - img [ref=e372]
+            - generic [ref=e376]:
+              - paragraph [ref=e377]: "5"
+              - paragraph [ref=e378]: +1 vs. mes ant.
+          - generic [ref=e380]:
+            - generic [ref=e381]:
+              - generic [ref=e382]: Avance físico prom.
+              - img [ref=e384]
+            - generic [ref=e387]:
+              - paragraph [ref=e388]: 65%
+              - paragraph [ref=e389]: +3.2 pts
+          - generic [ref=e391]:
+            - generic [ref=e392]:
+              - generic [ref=e393]: Monto contratado
+              - img [ref=e395]
+            - generic [ref=e398]:
+              - paragraph [ref=e399]: $35.6 M
+              - paragraph [ref=e400]: 7 contratos
+          - generic [ref=e402]:
+            - generic [ref=e403]:
+              - generic [ref=e404]: Estimado / facturado
+              - img [ref=e406]
+            - generic [ref=e410]:
+              - paragraph [ref=e411]: $18 M
+              - paragraph [ref=e412]: $20 M estimado
+          - generic [ref=e414]:
+            - generic [ref=e415]:
+              - generic [ref=e416]: Margen estimado
+              - img [ref=e418]
+            - generic [ref=e422]:
+              - paragraph [ref=e423]: 14.6%
+              - paragraph [ref=e424]: "-0.8 pts"
+          - generic [ref=e426]:
+            - generic [ref=e427]:
+              - generic [ref=e428]: Flujo del mes
+              - img [ref=e430]
+            - generic [ref=e433]:
+              - paragraph [ref=e434]: $1.8 M
+              - paragraph [ref=e435]: +18.4%
+        - generic [ref=e436]:
+          - generic [ref=e437]:
+            - generic [ref=e438]:
+              - generic [ref=e439]:
+                - generic [ref=e440]: Curva S por obra
+                - generic [ref=e441]: "Avance acumulado: programado vs. real vs. estimado (%)"
+              - combobox "Seleccionar obra" [ref=e442]:
+                - generic [ref=e443]: obra-001
+                - img: ▼
+              - textbox [ref=e444]: obra-001
+            - generic [ref=e448]:
+              - generic [ref=e450]:
+                - generic [ref=e451]: Estimado
+                - generic [ref=e453]: Programado
+                - generic [ref=e455]: Real
+              - application [ref=e457]:
+                - generic [ref=e479]:
+                  - generic [ref=e480]:
+                    - generic [ref=e482]: Ene
+                    - generic [ref=e484]: Feb
+                    - generic [ref=e486]: Mar
+                    - generic [ref=e488]: Abr
+                    - generic [ref=e490]: May
+                    - generic [ref=e492]: Jun
+                  - generic [ref=e493]:
+                    - generic [ref=e495]: 0%
+                    - generic [ref=e497]: 25%
+                    - generic [ref=e499]: 50%
+                    - generic [ref=e501]: 75%
+                    - generic [ref=e503]: 100%
+          - generic [ref=e504]:
+            - generic [ref=e505]:
+              - generic [ref=e506]: Ingresos y flujo de efectivo
+              - generic [ref=e507]: Últimos 6 meses · MXN
+            - generic [ref=e511]:
+              - generic [ref=e513]:
+                - generic [ref=e514]: Egresos
+                - generic [ref=e516]: Ingresos
+              - application [ref=e518]:
+                - generic [ref=e565]:
+                  - generic [ref=e566]:
+                    - generic [ref=e568]: Ene
+                    - generic [ref=e570]: Feb
+                    - generic [ref=e572]: Mar
+                    - generic [ref=e574]: Abr
+                    - generic [ref=e576]: May
+                    - generic [ref=e578]: Jun
+                  - generic [ref=e579]:
+                    - generic [ref=e581]: $0
+                    - generic [ref=e583]: $500 k
+                    - generic [ref=e585]: $1 M
+                    - generic [ref=e587]: $1.5 M
+                    - generic [ref=e589]: $2 M
+        - generic [ref=e590]:
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - generic [ref=e594]:
+                - generic [ref=e595]: Obras activas
+                - generic [ref=e596]: Control físico-financiero por proyecto
+              - button "Ver todas" [ref=e597]:
+                - text: Ver todas
+                - img
+            - table [ref=e601]:
+              - rowgroup [ref=e602]:
+                - row "Obra % Avance físico % Avance financ. Presupuesto Estimado Facturado Desviación Acción" [ref=e603]:
+                  - columnheader "Obra" [ref=e604]
+                  - columnheader "% Avance físico" [ref=e605]
+                  - columnheader "% Avance financ." [ref=e606]
+                  - columnheader "Presupuesto" [ref=e607]
+                  - columnheader "Estimado" [ref=e608]
+                  - columnheader "Facturado" [ref=e609]
+                  - columnheader "Desviación" [ref=e610]
+                  - columnheader "Acción" [ref=e611]
+              - rowgroup [ref=e612]:
+                - row "Rehabilitación Ducto 36\" Cactus–Nuevo PEMEX PEMEX Transformación Industrial En ejecución Reforma, Chiapas 78% 78% 71% 71% $8.5 M $6 M $5.4 M +7 pts Ver" [ref=e613]:
+                  - cell "Rehabilitación Ducto 36\" Cactus–Nuevo PEMEX PEMEX Transformación Industrial En ejecución Reforma, Chiapas" [ref=e614]:
+                    - generic [ref=e615]:
+                      - generic [ref=e616]: Rehabilitación Ducto 36" Cactus–Nuevo PEMEX
+                      - generic [ref=e617]: PEMEX Transformación Industrial
+                      - generic [ref=e618]:
+                        - generic [ref=e619]: En ejecución
+                        - generic [ref=e620]: Reforma, Chiapas
+                  - cell "78% 78%" [ref=e621]:
+                    - generic [ref=e622]:
+                      - progressbar [ref=e623]: x
+                      - generic [ref=e626]: 78%
+                  - cell "71% 71%" [ref=e627]:
+                    - generic [ref=e628]:
+                      - progressbar [ref=e629]: x
+                      - generic [ref=e632]: 71%
+                  - cell "$8.5 M" [ref=e633]
+                  - cell "$6 M" [ref=e634]
+                  - cell "$5.4 M" [ref=e635]
+                  - cell "+7 pts" [ref=e636]:
+                    - generic [ref=e637]: +7 pts
+                  - cell "Ver" [ref=e638]:
+                    - button "Ver" [ref=e639]:
+                      - text: Ver
+                      - img
+                - row "Plataforma Industrial Compresión Atasta PEMEX Exploración y Producción En ejecución Atasta, Campeche 54% 54% 49% 49% $7.3 M $3.6 M $3.3 M +5 pts Ver" [ref=e640]:
+                  - cell "Plataforma Industrial Compresión Atasta PEMEX Exploración y Producción En ejecución Atasta, Campeche" [ref=e641]:
+                    - generic [ref=e642]:
+                      - generic [ref=e643]: Plataforma Industrial Compresión Atasta
+                      - generic [ref=e644]: PEMEX Exploración y Producción
+                      - generic [ref=e645]:
+                        - generic [ref=e646]: En ejecución
+                        - generic [ref=e647]: Atasta, Campeche
+                  - cell "54% 54%" [ref=e648]:
+                    - generic [ref=e649]:
+                      - progressbar [ref=e650]: x
+                      - generic [ref=e653]: 54%
+                  - cell "49% 49%" [ref=e654]:
+                    - generic [ref=e655]:
+                      - progressbar [ref=e656]: x
+                      - generic [ref=e659]: 49%
+                  - cell "$7.3 M" [ref=e660]
+                  - cell "$3.6 M" [ref=e661]
+                  - cell "$3.3 M" [ref=e662]
+                  - cell "+5 pts" [ref=e663]:
+                    - generic [ref=e664]: +5 pts
+                  - cell "Ver" [ref=e665]:
+                    - button "Ver" [ref=e666]:
+                      - text: Ver
+                      - img
+                - row "Subestación Eléctrica 115 kV Dos Bocas Comisión Federal de Electricidad En ejecución Paraíso, Tabasco 62% 62% 66% 66% $4.8 M $3.2 M $2.5 M -4 pts Ver" [ref=e667]:
+                  - cell "Subestación Eléctrica 115 kV Dos Bocas Comisión Federal de Electricidad En ejecución Paraíso, Tabasco" [ref=e668]:
+                    - generic [ref=e669]:
+                      - generic [ref=e670]: Subestación Eléctrica 115 kV Dos Bocas
+                      - generic [ref=e671]: Comisión Federal de Electricidad
+                      - generic [ref=e672]:
+                        - generic [ref=e673]: En ejecución
+                        - generic [ref=e674]: Paraíso, Tabasco
+                  - cell "62% 62%" [ref=e675]:
+                    - generic [ref=e676]:
+                      - progressbar [ref=e677]: x
+                      - generic [ref=e680]: 62%
+                  - cell "66% 66%" [ref=e681]:
+                    - generic [ref=e682]:
+                      - progressbar [ref=e683]: x
+                      - generic [ref=e686]: 66%
+                  - cell "$4.8 M" [ref=e687]
+                  - cell "$3.2 M" [ref=e688]
+                  - cell "$2.5 M" [ref=e689]
+                  - cell "-4 pts" [ref=e690]:
+                    - generic [ref=e691]: "-4 pts"
+                  - cell "Ver" [ref=e692]:
+                    - button "Ver" [ref=e693]:
+                      - text: Ver
+                      - img
+                - row "Estructura Metálica Rack de Tuberías Refinería PEMEX Logística En ejecución Dos Bocas, Tabasco 41% 41% 38% 38% $3.6 M $1.4 M $1.2 M +3 pts Ver" [ref=e694]:
+                  - cell "Estructura Metálica Rack de Tuberías Refinería PEMEX Logística En ejecución Dos Bocas, Tabasco" [ref=e695]:
+                    - generic [ref=e696]:
+                      - generic [ref=e697]: Estructura Metálica Rack de Tuberías Refinería
+                      - generic [ref=e698]: PEMEX Logística
+                      - generic [ref=e699]:
+                        - generic [ref=e700]: En ejecución
+                        - generic [ref=e701]: Dos Bocas, Tabasco
+                  - cell "41% 41%" [ref=e702]:
+                    - generic [ref=e703]:
+                      - progressbar [ref=e704]: x
+                      - generic [ref=e707]: 41%
+                  - cell "38% 38%" [ref=e708]:
+                    - generic [ref=e709]:
+                      - progressbar [ref=e710]: x
+                      - generic [ref=e713]: 38%
+                  - cell "$3.6 M" [ref=e714]
+                  - cell "$1.4 M" [ref=e715]
+                  - cell "$1.2 M" [ref=e716]
+                  - cell "+3 pts" [ref=e717]:
+                    - generic [ref=e718]: +3 pts
+                  - cell "Ver" [ref=e719]:
+                    - button "Ver" [ref=e720]:
+                      - text: Ver
+                      - img
+                - row "Obra Civil Patio de Maniobras Coatzacoalcos CFE Generación VI Por iniciar Coatzacoalcos, Veracruz 4% 4% 2% 2% $2.5 M $110 k $0 +2 pts Ver" [ref=e721]:
+                  - cell "Obra Civil Patio de Maniobras Coatzacoalcos CFE Generación VI Por iniciar Coatzacoalcos, Veracruz" [ref=e722]:
+                    - generic [ref=e723]:
+                      - generic [ref=e724]: Obra Civil Patio de Maniobras Coatzacoalcos
+                      - generic [ref=e725]: CFE Generación VI
+                      - generic [ref=e726]:
+                        - generic [ref=e727]: Por iniciar
+                        - generic [ref=e728]: Coatzacoalcos, Veracruz
+                  - cell "4% 4%" [ref=e729]:
+                    - generic [ref=e730]:
+                      - progressbar [ref=e731]: x
+                      - generic [ref=e734]: 4%
+                  - cell "2% 2%" [ref=e735]:
+                    - generic [ref=e736]:
+                      - progressbar [ref=e737]: x
+                      - generic [ref=e740]: 2%
+                  - cell "$2.5 M" [ref=e741]
+                  - cell "$110 k" [ref=e742]
+                  - cell "$0" [ref=e743]
+                  - cell "+2 pts" [ref=e744]:
+                    - generic [ref=e745]: +2 pts
+                  - cell "Ver" [ref=e746]:
+                    - button "Ver" [ref=e747]:
+                      - text: Ver
+                      - img
+                - row "Interconexión Ducto 24\" Terminal Marítima PEMEX Transformación Industrial En ejecución Cd. del Carmen, Campeche 88% 88% 84% 84% $5.2 M $4.5 M $4.4 M +4 pts Ver" [ref=e748]:
+                  - cell "Interconexión Ducto 24\" Terminal Marítima PEMEX Transformación Industrial En ejecución Cd. del Carmen, Campeche" [ref=e749]:
+                    - generic [ref=e750]:
+                      - generic [ref=e751]: Interconexión Ducto 24" Terminal Marítima
+                      - generic [ref=e752]: PEMEX Transformación Industrial
+                      - generic [ref=e753]:
+                        - generic [ref=e754]: En ejecución
+                        - generic [ref=e755]: Cd. del Carmen, Campeche
+                  - cell "88% 88%" [ref=e756]:
+                    - generic [ref=e757]:
+                      - progressbar [ref=e758]: x
+                      - generic [ref=e761]: 88%
+                  - cell "84% 84%" [ref=e762]:
+                    - generic [ref=e763]:
+                      - progressbar [ref=e764]: x
+                      - generic [ref=e767]: 84%
+                  - cell "$5.2 M" [ref=e768]
+                  - cell "$4.5 M" [ref=e769]
+                  - cell "$4.4 M" [ref=e770]
+                  - cell "+4 pts" [ref=e771]:
+                    - generic [ref=e772]: +4 pts
+                  - cell "Ver" [ref=e773]:
+                    - button "Ver" [ref=e774]:
+                      - text: Ver
+                      - img
+                - row "Tanque de Almacenamiento API-650 20,000 bbl PEMEX Logística Suspendida Villahermosa, Tabasco 33% 33% 35% 35% $3.7 M $1.2 M $1.2 M -2 pts Ver" [ref=e775]:
+                  - cell "Tanque de Almacenamiento API-650 20,000 bbl PEMEX Logística Suspendida Villahermosa, Tabasco" [ref=e776]:
+                    - generic [ref=e777]:
+                      - generic [ref=e778]: Tanque de Almacenamiento API-650 20,000 bbl
+                      - generic [ref=e779]: PEMEX Logística
+                      - generic [ref=e780]:
+                        - generic [ref=e781]: Suspendida
+                        - generic [ref=e782]: Villahermosa, Tabasco
+                  - cell "33% 33%" [ref=e783]:
+                    - generic [ref=e784]:
+                      - progressbar [ref=e785]: x
+                      - generic [ref=e788]: 33%
+                  - cell "35% 35%" [ref=e789]:
+                    - generic [ref=e790]:
+                      - progressbar [ref=e791]: x
+                      - generic [ref=e794]: 35%
+                  - cell "$3.7 M" [ref=e795]
+                  - cell "$1.2 M" [ref=e796]
+                  - cell "$1.2 M" [ref=e797]
+                  - cell "-2 pts" [ref=e798]:
+                    - generic [ref=e799]: "-2 pts"
+                  - cell "Ver" [ref=e800]:
+                    - button "Ver" [ref=e801]:
+                      - text: Ver
+                      - img
+          - generic [ref=e802]:
+            - generic [ref=e803]:
+              - generic [ref=e804]:
+                - generic [ref=e805]: Alertas y pendientes
+                - generic [ref=e806]: "5"
+              - generic [ref=e807]: Requieren atención de Dirección
+            - generic [ref=e808]:
+              - 'button "3 estimaciones por autorizar Alta Estimación #14 ducto 36\" por $0.6M MDP Ducto 36\" Cactus" [ref=e809]':
+                - img [ref=e811]
+                - generic [ref=e816]:
+                  - generic [ref=e817]:
+                    - generic [ref=e818]: 3 estimaciones por autorizar
+                    - generic [ref=e819]: Alta
+                  - generic [ref=e820]: "Estimación #14 ducto 36\" por $0.6M MDP"
+                  - generic [ref=e821]: Ducto 36" Cactus
+                - img [ref=e822]
+              - button "5 CFDI pendientes de timbrar Alta Vencen el 30/06/2025 Plataforma Atasta" [ref=e824]:
+                - img [ref=e826]
+                - generic [ref=e829]:
+                  - generic [ref=e830]:
+                    - generic [ref=e831]: 5 CFDI pendientes de timbrar
+                    - generic [ref=e832]: Alta
+                  - generic [ref=e833]: Vencen el 30/06/2025
+                  - generic [ref=e834]: Plataforma Atasta
+                - img [ref=e835]
+              - button "2 permisos SSPA por vencer Media Permiso de trabajo en caliente vence en 3 días Rack de Tuberías" [ref=e837]:
+                - img [ref=e839]
+                - generic [ref=e841]:
+                  - generic [ref=e842]:
+                    - generic [ref=e843]: 2 permisos SSPA por vencer
+                    - generic [ref=e844]: Media
+                  - generic [ref=e845]: Permiso de trabajo en caliente vence en 3 días
+                  - generic [ref=e846]: Rack de Tuberías
+                - img [ref=e847]
+              - button "4 certificaciones de soldadores por vencer Media WPS API 1104 vence 15/07/2025 Interconexión 24\"" [ref=e849]:
+                - img [ref=e851]
+                - generic [ref=e853]:
+                  - generic [ref=e854]:
+                    - generic [ref=e855]: 4 certificaciones de soldadores por vencer
+                    - generic [ref=e856]: Media
+                  - generic [ref=e857]: WPS API 1104 vence 15/07/2025
+                  - generic [ref=e858]: Interconexión 24"
+                - img [ref=e859]
+              - button "1 material sin certificado de colada Baja Tubería ASTM A106 Gr.B lote L-2291 Plataforma Atasta" [ref=e861]:
+                - img [ref=e863]
+                - generic [ref=e869]:
+                  - generic [ref=e870]:
+                    - generic [ref=e871]: 1 material sin certificado de colada
+                    - generic [ref=e872]: Baja
+                  - generic [ref=e873]: Tubería ASTM A106 Gr.B lote L-2291
+                  - generic [ref=e874]: Plataforma Atasta
+                - img [ref=e875]
+              - button "Ver todas las alertas" [ref=e877]
+  - region "Notifications alt+T"
+  - alert [ref=e347]
+  - generic [ref=e878]: $0

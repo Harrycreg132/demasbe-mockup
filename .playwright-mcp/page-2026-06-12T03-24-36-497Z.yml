@@ -1,0 +1,49 @@
+- generic [active] [ref=e1]:
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - button "Toggle Sidebar" [ref=e5]:
+        - img
+        - generic [ref=e6]: Toggle Sidebar
+      - textbox [ref=e7]: demasbe
+      - textbox [ref=e8]: obra-001
+      - generic [ref=e9]:
+        - img
+        - searchbox "Buscador global" [ref=e10]
+      - generic [ref=e11]:
+        - button
+        - button "Cambiar tema" [ref=e12]:
+          - img
+        - button "Notificaciones, sin notificaciones nuevas" [ref=e13]:
+          - img
+        - button
+        - button "Ayuda" [ref=e14]:
+          - img
+        - separator [ref=e15]
+        - button
+        - button "Menú de usuario" [ref=e16]:
+          - generic [ref=e18]: LG
+    - generic [ref=e19]:
+      - navigation "breadcrumb" [ref=e21]:
+        - list [ref=e22]:
+          - generic [ref=e23]:
+            - listitem [ref=e24]:
+              - link "Obra" [ref=e25] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e26]:
+              - img [ref=e27]
+          - listitem [ref=e30]:
+            - link "Proyectos" [disabled] [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading "Proyectos / Obras" [level=1] [ref=e34]
+          - paragraph [ref=e35]: "Entidad central del sistema: presupuesto, contrato, avance, costos y más por obra."
+        - generic [ref=e36]:
+          - button
+          - 'button "Estado: vista" [ref=e37]'
+          - link "Nueva obra" [ref=e38] [cursor=pointer]:
+            - /url: /proyectos/nueva
+            - img
+            - text: Nueva obra
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e55] [cursor=pointer]:
+    - img [ref=e56]
