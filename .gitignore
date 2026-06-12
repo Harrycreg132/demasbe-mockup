@@ -13,3 +13,16 @@ __v0_jsx-dev-runtime.ts
 node_modules
 .next/
 .DS_Store
+
+# QA artifacts and screenshots
+*.png
+!public/*.png
+!public/**/*.png
+.playwright-mcp/
+REPORTE-QA-DEMASBE.md
+qa-audit-log.md
+console-*.yml
+dashboard-*.yml
+sidebar-test.yml
+post-overlay.yml
+initial-*.yml
